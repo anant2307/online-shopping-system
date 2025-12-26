@@ -1,0 +1,5 @@
+package com.shopping.checkout.service;
+
+public class CheckoutService {
+
+}

@@ -1,0 +1,12 @@
+spring.application.name=Eureka_Server
+server.port=8761
+
+# Bind server to localhost
+server.address=localhost
+
+# Eureka Server settings
+eureka.client.register-with-eureka=false
+eureka.client.fetch-registry=false
+
+# Optional but recommended
+eureka.instance.hostname=localhost

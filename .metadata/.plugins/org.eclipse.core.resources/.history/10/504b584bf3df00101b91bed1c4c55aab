@@ -1,0 +1,18 @@
+package com.shopping.checkout.controller;
+
+@RestController
+@RequestMapping("/checkout")
+public class CheckoutController {
+
+    @Autowired
+    private CheckoutService service;
+
+    @PostMapping("/{userId}")
+    public Order checkout(
+            @PathVariable Long userId,
+            @RequestParam String paymentMethod) {
+
+        return service.checkout(userId, paymentMethod);
+    }
+}
+

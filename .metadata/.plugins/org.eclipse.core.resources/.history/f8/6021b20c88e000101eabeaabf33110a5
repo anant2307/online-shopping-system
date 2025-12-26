@@ -1,0 +1,18 @@
+spring.application.name=cart-service
+server.port=8085
+
+# Database (H2)
+spring.datasource.url=jdbc:h2:mem:cartdb
+spring.datasource.driver-class-name=org.h2.Driver
+spring.datasource.username=sa
+spring.datasource.password=
+
+spring.jpa.hibernate.ddl-auto=update
+spring.jpa.show-sql=true
+
+# Eureka Server
+eureka.client.service-url.defaultZone=http://localhost:8761/eureka/
+
+# Eureka Client - Localhost settings
+eureka.instance.hostname=localhost
+eureka.instance.prefer-ip-address=false

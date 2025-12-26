@@ -1,0 +1,5 @@
+package com.shoping.cart.status;
+
+public enum PaymentStatus {
+
+}

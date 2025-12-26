@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<dirs>
+    <entry loc="/opt/sts-4.32.1.RELEASE/plugins/org.eclipse.justj.openjdk.hotspot.jre.full.linux.x86_64_21.0.8.v20250724-1412" stamp="1761378645000"/>
+    <entry loc="/opt/sts-4.32.1.RELEASE/plugins/org.eclipse.justj.openjdk.hotspot.jre.full.linux.x86_64_21.0.8.v20250724-1412/jre" stamp="1761378645000"/>
+    <entry loc="/usr/lib/jvm/java-17-openjdk-amd64" stamp="1765773811074"/>
+    <entry loc="/usr/lib/jvm/java-21-openjdk-amd64" stamp="1765773804810"/>
+    <entry loc="/usr/lib/jvm/java-8-openjdk-amd64" stamp="1765773813197"/>
+    <entry loc="/usr/lib/jvm/java-11-openjdk-amd64" stamp="1765773786055"/>
+</dirs>

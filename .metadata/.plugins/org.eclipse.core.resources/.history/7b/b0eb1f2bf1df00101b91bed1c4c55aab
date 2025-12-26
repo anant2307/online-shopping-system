@@ -1,0 +1,18 @@
+spring.application.name=Shopping_Checkout
+
+server.port=8082
+
+spring.application.name=checkout-service
+
+# Database (H2)
+spring.datasource.url=jdbc:h2:mem:checkoutdb
+spring.datasource.driver-class-name=org.h2.Driver
+spring.datasource.username=sa
+spring.datasource.password=
+
+spring.jpa.hibernate.ddl-auto=update
+spring.jpa.show-sql=true
+
+# Eureka
+eureka.client.service-url.defaultZone=http://localhost:8761/eureka/
+

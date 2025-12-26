@@ -1,0 +1,10 @@
+spring.application.name=eureka-server
+server.port=8761
+
+# IMPORTANT: do NOT set server.address unless you really need it
+# server.address=localhost  ❌ (remove this)
+
+eureka.client.register-with-eureka=false
+eureka.client.fetch-registry=false
+
+eureka.instance.hostname=localhost
